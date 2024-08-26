@@ -15,3 +15,25 @@ Parameters:
 * provided –
 * **Defaults** (the model is saved in the current location.) –
 * **None.** –
+
+```
+{
+# Python packages imports
+import os
+import sys
+
+try:
+    # PyCSI import
+    import pyCSI
+
+except ImportError:
+    ###################################################################
+    # The following lines are only necessary for these tutorials
+    from pathlib import Path
+    pyCSI_dir = str(Path(os.getcwd()).parents[2])
+    os.chdir(pyCSI_dir)
+    import pyCSI
+    ###################################################################
+
+}
+```
